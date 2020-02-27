@@ -16,3 +16,4 @@ Reubicación estática. Asignar un espacio de memoria fijo a los programas.
 
 **Espacios de direcciones**
 Cada programa consigue una seccion de memoria asignada a si mismo y a nadie mas.
+
