@@ -69,8 +69,14 @@ Proceso de intercambio
 - Asignar memoria, desasignar memoria, liberar memoria y redimensionar memoria.
 
 Como hablar con el heap?
-- Usar funciones 
-- 
+- Usar funciones:
+    -Malloc: Reasignacion sin inicializar la memoria
+    -Calloc: Aqui si inicializa la memoria
+    -Realloc: reubicar
+    -Free: liberar
+- Si se evita usar Heap
+   -No permitir que el programar interactue con el.
  
+
 
 
