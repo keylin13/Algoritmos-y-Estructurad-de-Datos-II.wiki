@@ -13,9 +13,9 @@ Cada modelo esta compuesto por un set de diagramas
 Esta el diagrama de caso de uso, captura el comportamiento de un sistema, subsistema, clase o componente y aparece como un usuario transparente
 Interacción con diferentes tareas y esta la especificación. 
 
-Its partition the system into transactions meaningful to actors (una operación se divide en tareas con sentido)
-En un caso coherente unit de funcionalidad es expresado en términos de mensajes 
-Logical descripcion if a slice of funciionality 
+Su partición del sistema en transacciones significativas para los actores (una operación se divide en tareas con sentido)
+En un caso coherente, unidad de funcionalidad es expresada en términos de mensajes
+Descripcion logica si una rebanada de funcionalidad
 
 Los actores se comunican con el caso de uso. Uno especifica la operación de un sistema de manera muy eficiente, con este tipo de diagramas.  
 Posee flujos básicos y alternativos. Si todo esta bien sigue la secuencia, si no se debe ejecutar de nuevo. 
@@ -25,16 +25,15 @@ Se puede especificar diagramas de caso de uso donde tiene un caso de uso general
 
 ### Relaciones 
 
-Asociación: La comunicación entre un actor y un uso de caso que los participantes están en 
+Asociación: La comunicación entre un actor y un uso de caso que los participantes están 
 
-Extensión: The insertion of additional behavior into base use case that does not know about it
+Extensión: la inserción de un comportamiento adicional en el caso de uso base que no conoce
 
-Incluir: The insertion of additional behavior into base use case that explicity describe the insertion
+Incluir: la inserción de un comportamiento adicional en el caso de uso base que describe explícitamente la inserción
 
-Uso caso generalización: Una relación entre un uso del caso general y un uso de caso mas especifico 
+Uso caso generalización: Una relación entre un uso del caso general y un uso de caso más específico
 
-
-- Includes the steps from one use case into another
+Incluye los pasos de un caso de uso a otro
 
 
 
