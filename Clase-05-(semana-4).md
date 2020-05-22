@@ -15,3 +15,16 @@ Metodo es el medio de contacto
 
 ¿Cuando es una clase abstracta?
 
+- Sobreescritura (mismo nombre y parametros)
+- Sobrecargar (mismo nombre y parametros con diferente metodo)
+
+### Polimosfirmo
+
+Dos clases ejecutan la misma accion pero de forma diferente
+
+- Algo puede tomar diferentes formas
+- se puede implementar de forma estatica o en tiempo de ejecucion 
+
+
+ 
+
