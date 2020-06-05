@@ -1,0 +1,38 @@
+A partir de aca, clases virtuales por cuarentena.
+
+Repaso 
+### Sistema operativo 
+- El software esta sobre el hardware 
+
+### Funciones principales 
+- Proporciona API para desarrolladores de recursos abstractos 
+- Gestiona todos los recursos de la maquina
+- Administracion e proceso
+- Administracion de memoria
+- Administracion de archivos y discos
+- Administracion de I/O
+
+La memoria RAM es un recurso valioso y debe manejarse con cuidado.
+- La parte del sistema operativo que administra la memoria se llama
+Administrador de memoria
+- Ha habido diferentes esquemas o enfoques sobre cómo gestionar
+memoria correctamente:
+◆ Sin separación de la memoria física (sin abstracción).
+◆ Espacios de direcciones.
+◆ Memoria virtual.
+
+### Gestión de memoria (sin abstracción)
+Estrategia: Todo el programa en memoria.Solo un programa en memoria. 
+
+Como hacer multiprogramacion?
+- Hilos.
+- Intercambio.
+- Reubicación estática.
+
+### Espacios de direcciones 
+Estrategias: Cada programa obtiene una sección de la memoria asignado a sí mismo y nadie más. Base y límite de registros. En este enfoque, el programa completo tenía estar en la memoria
+
+Como hacer multiprogramacion? Reubicacion estatica
+
+### Memoria Virtual
+Cada programa tiene su espacio de memoria que está separado en páginas de tamaño fijo. Cada página es un pequeño rango de memoria direcciones. Partes del programa en memoria
