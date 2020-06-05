@@ -36,3 +36,23 @@ Como hacer multiprogramacion? Reubicacion estatica
 
 ### Memoria Virtual
 Cada programa tiene su espacio de memoria que está separado en páginas de tamaño fijo. Cada página es un pequeño rango de memoria direcciones. Partes del programa en memoria
+ 
+Como hacer multiprogramacion? 
+Solo algunas páginas en memoria y varios programas en memoria con sus respectivos páginas.
+
+### Nivel de programa
+- Un programa en ejecución (proceso) tiene una estructura bien conocida por su memoria.
+- Este diseño de memoria puede variar según el lenguaje de programación, pero es similar conceptualmente.
+
+## Stack
+-Se comporta en LIFO.
+-Espacio de almacenamiento para todos variables automáticas para la nueva función llamada.
+-Número de línea, función de la llamada 
+-Argumentos o parámetros de la llamada función.
+
+## Heap
+-No se gestiona automáticamente
+-El programador tiene que interactuar directamente
+- Asignar memoria.
+- Desasignar memoria / memoria libre.
+- Cambiar el tamaño de la memoria
