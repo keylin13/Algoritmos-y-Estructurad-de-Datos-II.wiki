@@ -46,7 +46,7 @@ anticipada a una cadena que comience en el diccionario.
 2. La subcadena en la posición de inicio del búfer p (cuenta de derecha a izquierda) y la longitud N se copia en el archivo de salida. ● c se escribe en el archivo de salida.
 
 # LZ78
-## El algoritmo básico es muy simple y ejecuta los siguientes pasos: Si bien hay símbolos en la entrada: S = Nulo, Pos = 0X = siguiente símbolo de entrada, S = SX Mientras S existe en el diccionario Pos = Pos (S) X = siguiente entrada símbolo, S = SX Salida: (Pos, X) Guardar S en el diccionario
+El algoritmo básico es muy simple y ejecuta los siguientes pasos: Si bien hay símbolos en la entrada: S = Nulo, Pos = 0X = siguiente símbolo de entrada, S = SX Mientras S existe en el diccionario Pos = Pos (S) X = siguiente entrada símbolo, S = SX Salida: (Pos, X) Guardar S en el diccionario
 
 # LZW
 El algoritmo básico es muy simple y realiza bucles ejecutando los siguientes pasos: De i = 0 a 255 Pos (i) <-SiS = nulo Mientras haya símbolos en la entrada: X = siguiente símbolo de entrada Si SX existe en el diccionario S <-SXX = siguiente entrada símbolo Escriba en la salida la posición de S en el diccionario. Agregue SX en el diccionario S <-X
