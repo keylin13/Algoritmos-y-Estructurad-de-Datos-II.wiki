@@ -1,6 +1,10 @@
-A partir de aca, clases virtuales por cuarentena.
 
-Repaso 
+### **`A partir de aca, clases virtuales por cuarentena.`**
+### **`Se ordena segun tema, no por semana.`**
+
+Repaso
+
+
 ### Sistema operativo 
 - El software esta sobre el hardware 
 
